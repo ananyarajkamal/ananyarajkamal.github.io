@@ -1764,6 +1764,29 @@ html, body {
   .postcard-name { font-size: 18px !important; }
   .postcard-msg { font-size: 13px !important; line-height: 1.6 !important; }
 }
+
+/* ═══════════════════════════════════════════
+   COMMUNITY BULLETS STYLING
+═══════════════════════════════════════════ */
+.comm-bullets {
+  list-style: none; padding: 0; margin: 0;
+  display: flex; flex-direction: column; gap: 12px;
+}
+.comm-bullets li {
+  display: flex; flex-direction: column; gap: 2px;
+  font-family: var(--font-body); font-size: 14px; line-height: 1.65;
+}
+@media (min-width: 640px) {
+  .comm-bullets li { flex-direction: row; gap: 8px; }
+}
+.comm-bullets li strong {
+  color: #CC0000; font-weight: 700; flex-shrink: 0; white-space: nowrap;
+}
+.comm-bullets li span {
+  color: var(--charcoal-soft);
+}
+body.dark-mode .comm-bullets li strong { color: #FF8888 !important; }
+body.dark-mode .comm-bullets li span { color: #E2DCD2 !important; }
 </style>
 </head>
 <body>
@@ -2407,7 +2430,7 @@ html, body {
   <div class="exp-grid">
     <div class="exp-card reveal">
       <div>
-        <h3 class="exp-role">Software Engineering Intern</h3>
+        <h3 class="exp-role">Intern</h3>
         <p class="exp-meta">MAAS Infosolutions / Patna Municipal Corp · Jun–Jul 2025</p>
       </div>
       <p class="exp-desc">Contributed to a production-grade fleet management system for the Patna Municipal Corporation · tracking 1,318 municipal vehicles across workshops, maintenance cycles, spare parts inventory, and vendor procurement modules. Understood large-scale civic infrastructure architecture, role-based access control, and real-world system maintenance.</p>
@@ -2435,7 +2458,41 @@ html, body {
       <p class="comm-name">Juvenile Care Club</p>
       <p class="comm-meta">Senior Core Member · Design Domain</p>
     </div>
-    <p class="comm-desc">Volunteered in community outreach · visiting cancer care centers, spending time with orphaned children, running outreach stalls, and designing visual social media campaigns to highlight the club's social impact.</p>
+    <div class="comm-details">
+      <p class="comm-desc" style="margin-bottom: 16px;">
+        Contributed to community outreach and social-impact initiatives focused on child welfare, education, and awareness. Key contributions included:
+      </p>
+      <ul class="comm-bullets">
+        <li>
+          <strong>Project Jazba:</strong>
+          <span>Supported fundraising stalls during Riviera by helping promote and sell handmade products to raise funds for underprivileged and special-needs children.</span>
+        </li>
+        <li>
+          <strong>JC Flash Mob:</strong>
+          <span>Participated in awareness-driven performances addressing issues such as child safety, child labour, and child trafficking.</span>
+        </li>
+        <li>
+          <strong>JCPL:</strong>
+          <span>Volunteered in organizing sports and cultural activities for children from partner orphanages and shelter homes.</span>
+        </li>
+        <li>
+          <strong>Cancer Care Visits:</strong>
+          <span>Engaged with children undergoing cancer treatment through interactive activities and craft sessions, helping create a positive and supportive environment.</span>
+        </li>
+        <li>
+          <strong>Orphanage Visits:</strong>
+          <span>Participated in recreational activities, educational initiatives, and distribution of essential supplies to children.</span>
+        </li>
+        <li>
+          <strong>Design &amp; Outreach:</strong>
+          <span>Created promotional and awareness content for club events and social-impact campaigns, including posters and social media creatives.</span>
+        </li>
+        <li>
+          <strong>Ice Breaker:</strong>
+          <span>Assisted in welcoming and engaging new volunteers as part of the club’s recruitment and onboarding activities.</span>
+        </li>
+      </ul>
+    </div>
   </div>
 </section>
 
