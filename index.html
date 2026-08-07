@@ -1787,6 +1787,90 @@ html, body {
 }
 body.dark-mode .comm-bullets li strong { color: #FF8888 !important; }
 body.dark-mode .comm-bullets li span { color: #E2DCD2 !important; }
+
+/* ═══════════════════════════════════════════
+   REDESIGNED COMMUNITY SECTION (FULL-WIDTH 2-COLUMN GRID)
+═══════════════════════════════════════════ */
+.comm-card {
+  display: flex !important; flex-direction: column !important;
+  background: white; border-radius: var(--radius-md); padding: 32px 36px !important;
+  box-shadow: var(--shadow-paper); border: 1.5px solid var(--beige-border);
+  border-left: 5px solid var(--sage) !important; width: 100% !important;
+}
+
+.comm-header-row {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; margin-bottom: 16px; padding-bottom: 16px;
+  border-bottom: 1.5px solid var(--beige-border);
+}
+
+.comm-name {
+  font-family: 'Playfair Display', serif; font-size: 24px !important; font-style: italic;
+  font-weight: 700; color: var(--charcoal) !important; margin-bottom: 4px;
+}
+
+.comm-meta {
+  font-family: var(--font-body) !important; font-size: 13.5px !important;
+  font-weight: 700 !important; color: #CC0000 !important; text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.comm-badge {
+  background: rgba(204,0,0,0.08); color: #CC0000;
+  border: 1px solid rgba(204,0,0,0.2); border-radius: 99px;
+  padding: 4px 14px; font-family: var(--font-body); font-size: 12px; font-weight: 700;
+}
+
+.comm-desc {
+  font-family: var(--font-body); font-size: 14.5px; line-height: 1.7;
+  color: var(--charcoal-soft) !important; margin-bottom: 22px;
+}
+
+.comm-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;
+}
+@media (max-width: 768px) {
+  .comm-grid { grid-template-columns: 1fr; }
+  .comm-item-full { grid-column: span 1 !important; }
+}
+
+.comm-item {
+  background: rgba(0,0,0,0.015); border: 1px solid var(--beige-border);
+  border-left: 3px solid #CC0000; border-radius: 8px; padding: 14px 18px;
+  transition: all 0.25s ease;
+}
+.comm-item:hover {
+  transform: translateY(-2px); box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  border-color: #CC0000;
+}
+
+.comm-item-full {
+  grid-column: span 2;
+}
+
+.comm-item-title {
+  font-family: var(--font-body); font-size: 14px; font-weight: 700;
+  color: var(--charcoal); margin-bottom: 4px;
+}
+
+.comm-item-text {
+  font-family: var(--font-body); font-size: 13px; line-height: 1.55;
+  color: var(--charcoal-soft); margin: 0;
+}
+
+/* Dark Mode Overrides for Community Grid */
+body.dark-mode .comm-card {
+  background: #1F182B !important; border: 1.5px solid #3F3354 !important;
+  border-left: 5px solid #A7F3D0 !important; box-shadow: 0 12px 32px rgba(0,0,0,0.5) !important;
+}
+body.dark-mode .comm-header-row { border-bottom-color: #3F3354 !important; }
+body.dark-mode .comm-name { color: #FAF7F2 !important; }
+body.dark-mode .comm-meta { color: #FF8888 !important; }
+body.dark-mode .comm-badge { background: rgba(255,255,255,0.1) !important; color: #FAF7F2 !important; border-color: rgba(255,255,255,0.15) !important; }
+body.dark-mode .comm-desc { color: #E2DCD2 !important; }
+body.dark-mode .comm-item { background: #16131C !important; border-color: #2E273A !important; border-left-color: #FF4D4D !important; }
+body.dark-mode .comm-item-title { color: #FAF7F2 !important; }
+body.dark-mode .comm-item-text { color: #E2DCD2 !important; }
 </style>
 </head>
 <body>
@@ -2454,44 +2538,49 @@ body.dark-mode .comm-bullets li span { color: #E2DCD2 !important; }
   </div>
 
   <div class="comm-card reveal">
-    <div>
-      <p class="comm-name">Juvenile Care Club</p>
-      <p class="comm-meta">Senior Core Member · Design Domain</p>
+    <!-- Header Row -->
+    <div class="comm-header-row">
+      <div>
+        <h3 class="comm-name">Juvenile Care Club</h3>
+        <p class="comm-meta">Senior Core Member &nbsp;·&nbsp; Design Domain</p>
+      </div>
+      <span class="comm-badge">Child Welfare &amp; Social Impact</span>
     </div>
-    <div class="comm-details">
-      <p class="comm-desc" style="margin-bottom: 16px;">
-        Contributed to community outreach and social-impact initiatives focused on child welfare, education, and awareness. Key contributions included:
-      </p>
-      <ul class="comm-bullets">
-        <li>
-          <strong>Project Jazba:</strong>
-          <span>Supported fundraising stalls during Riviera by helping promote and sell handmade products to raise funds for underprivileged and special-needs children.</span>
-        </li>
-        <li>
-          <strong>JC Flash Mob:</strong>
-          <span>Participated in awareness-driven performances focusing on social impact and community advocacy.</span>
-        </li>
-        <li>
-          <strong>JCPL:</strong>
-          <span>Volunteered in organizing sports and cultural activities for children from partner orphanages and shelter homes.</span>
-        </li>
-        <li>
-          <strong>Cancer Care Visits:</strong>
-          <span>Engaged with children undergoing cancer treatment through interactive activities and craft sessions, helping create a positive and supportive environment.</span>
-        </li>
-        <li>
-          <strong>Orphanage Visits:</strong>
-          <span>Participated in recreational activities, educational initiatives, and distribution of essential supplies to children.</span>
-        </li>
-        <li>
-          <strong>Design &amp; Outreach:</strong>
-          <span>Created promotional and awareness content for club events and social-impact campaigns, including posters and social media creatives.</span>
-        </li>
-        <li>
-          <strong>Ice Breaker:</strong>
-          <span>Assisted in welcoming and engaging new volunteers as part of the club’s recruitment and onboarding activities.</span>
-        </li>
-      </ul>
+
+    <p class="comm-desc">
+      Contributed to community outreach and social-impact initiatives focused on child welfare, education, and awareness. Key contributions included:
+    </p>
+
+    <!-- 2-Column Contributions Grid -->
+    <div class="comm-grid">
+      <div class="comm-item">
+        <div class="comm-item-title">Project Jazba</div>
+        <p class="comm-item-text">Supported fundraising stalls during Riviera by helping promote and sell handmade products to raise funds for underprivileged and special-needs children.</p>
+      </div>
+      <div class="comm-item">
+        <div class="comm-item-title">JC Flash Mob</div>
+        <p class="comm-item-text">Participated in awareness-driven performances focusing on social impact and community advocacy.</p>
+      </div>
+      <div class="comm-item">
+        <div class="comm-item-title">JCPL</div>
+        <p class="comm-item-text">Volunteered in organizing sports and cultural activities for children from partner orphanages and shelter homes.</p>
+      </div>
+      <div class="comm-item">
+        <div class="comm-item-title">Cancer Care Visits</div>
+        <p class="comm-item-text">Engaged with children undergoing cancer treatment through interactive activities and craft sessions, helping create a positive and supportive environment.</p>
+      </div>
+      <div class="comm-item">
+        <div class="comm-item-title">Orphanage Visits</div>
+        <p class="comm-item-text">Participated in recreational activities, educational initiatives, and distribution of essential supplies to children.</p>
+      </div>
+      <div class="comm-item">
+        <div class="comm-item-title">Design &amp; Outreach</div>
+        <p class="comm-item-text">Created promotional and awareness content for club events and social-impact campaigns, including posters and social media creatives.</p>
+      </div>
+      <div class="comm-item comm-item-full">
+        <div class="comm-item-title">Ice Breaker</div>
+        <p class="comm-item-text">Assisted in welcoming and engaging new volunteers as part of the club’s recruitment and onboarding activities.</p>
+      </div>
     </div>
   </div>
 </section>
