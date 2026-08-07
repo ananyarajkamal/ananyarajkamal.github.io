@@ -1788,15 +1788,7 @@ html, body {
 body.dark-mode .comm-bullets li strong { color: #FF8888 !important; }
 body.dark-mode .comm-bullets li span { color: #E2DCD2 !important; }
 
-/* ═══════════════════════════════════════════
-   REDESIGNED COMMUNITY SECTION (FULL-WIDTH 2-COLUMN GRID)
-═══════════════════════════════════════════ */
-.comm-card {
-  display: flex !important; flex-direction: column !important;
-  background: white; border-radius: var(--radius-md); padding: 32px 36px !important;
-  box-shadow: var(--shadow-paper); border: 1.5px solid var(--beige-border);
-  border-left: 5px solid var(--sage) !important; width: 100% !important;
-}
+
 
 .comm-header-row {
   display: flex; align-items: center; justify-content: space-between;
@@ -2538,49 +2530,44 @@ body.dark-mode .comm-item-text { color: #E2DCD2 !important; }
   </div>
 
   <div class="comm-card reveal">
-    <!-- Header Row -->
-    <div class="comm-header-row">
-      <div>
-        <h3 class="comm-name">Juvenile Care Club</h3>
-        <p class="comm-meta">Senior Core Member &nbsp;·&nbsp; Design Domain</p>
-      </div>
-      <span class="comm-badge">Child Welfare &amp; Social Impact</span>
+    <div>
+      <p class="comm-name">Juvenile Care Club</p>
+      <p class="comm-meta">Senior Core Member · Design Domain</p>
     </div>
-
-    <p class="comm-desc">
-      Contributed to community outreach and social-impact initiatives focused on child welfare, education, and awareness. Key contributions included:
-    </p>
-
-    <!-- 2-Column Contributions Grid -->
-    <div class="comm-grid">
-      <div class="comm-item">
-        <div class="comm-item-title">Project Jazba</div>
-        <p class="comm-item-text">Supported fundraising stalls during Riviera by helping promote and sell handmade products to raise funds for underprivileged and special-needs children.</p>
-      </div>
-      <div class="comm-item">
-        <div class="comm-item-title">JC Flash Mob</div>
-        <p class="comm-item-text">Participated in awareness-driven performances focusing on social impact and community advocacy.</p>
-      </div>
-      <div class="comm-item">
-        <div class="comm-item-title">JCPL</div>
-        <p class="comm-item-text">Volunteered in organizing sports and cultural activities for children from partner orphanages and shelter homes.</p>
-      </div>
-      <div class="comm-item">
-        <div class="comm-item-title">Cancer Care Visits</div>
-        <p class="comm-item-text">Engaged with children undergoing cancer treatment through interactive activities and craft sessions, helping create a positive and supportive environment.</p>
-      </div>
-      <div class="comm-item">
-        <div class="comm-item-title">Orphanage Visits</div>
-        <p class="comm-item-text">Participated in recreational activities, educational initiatives, and distribution of essential supplies to children.</p>
-      </div>
-      <div class="comm-item">
-        <div class="comm-item-title">Design &amp; Outreach</div>
-        <p class="comm-item-text">Created promotional and awareness content for club events and social-impact campaigns, including posters and social media creatives.</p>
-      </div>
-      <div class="comm-item comm-item-full">
-        <div class="comm-item-title">Ice Breaker</div>
-        <p class="comm-item-text">Assisted in welcoming and engaging new volunteers as part of the club’s recruitment and onboarding activities.</p>
-      </div>
+    <div class="comm-details">
+      <p class="comm-desc" style="margin-bottom: 16px;">
+        Contributed to community outreach and social-impact initiatives focused on child welfare, education, and awareness. Key contributions included:
+      </p>
+      <ul class="comm-bullets">
+        <li>
+          <strong>Project Jazba:</strong>
+          <span>Supported fundraising stalls during Riviera by helping promote and sell handmade products to raise funds for underprivileged and special-needs children.</span>
+        </li>
+        <li>
+          <strong>JC Flash Mob:</strong>
+          <span>Participated in awareness-driven performances focusing on social impact and community advocacy.</span>
+        </li>
+        <li>
+          <strong>JCPL:</strong>
+          <span>Volunteered in organizing sports and cultural activities for children from partner orphanages and shelter homes.</span>
+        </li>
+        <li>
+          <strong>Cancer Care Visits:</strong>
+          <span>Engaged with children undergoing cancer treatment through interactive activities and craft sessions, helping create a positive and supportive environment.</span>
+        </li>
+        <li>
+          <strong>Orphanage Visits:</strong>
+          <span>Participated in recreational activities, educational initiatives, and distribution of essential supplies to children.</span>
+        </li>
+        <li>
+          <strong>Design &amp; Outreach:</strong>
+          <span>Created promotional and awareness content for club events and social-impact campaigns, including posters and social media creatives.</span>
+        </li>
+        <li>
+          <strong>Ice Breaker:</strong>
+          <span>Assisted in welcoming and engaging new volunteers as part of the club’s recruitment and onboarding activities.</span>
+        </li>
+      </ul>
     </div>
   </div>
 </section>
